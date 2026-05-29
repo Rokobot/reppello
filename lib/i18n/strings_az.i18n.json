@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Tezliklə qoruyun, təbiətdə qalın"
+  },
+  "nav": {
+    "discover": "Kəşfet",
+    "search": "Axtar",
+    "map": "Xəritə",
+    "settings": "Ayarlar"
+  },
+  "discover": {
+    "title": "Bu günün təhlükələri",
+    "swipeHint": "Növbəti üçün sürüşdürün",
+    "tapHint": "Ətraflı məlumat üçün toxunun"
+  },
+  "search": {
+    "placeholder": "Heyvan axtar...",
+    "noResults": "Heç bir heyvan tapılmadı",
+    "filterAll": "Hamısı",
+    "filterInsects": "Həşəratlar",
+    "filterReptiles": "Sürünənlər",
+    "filterMammals": "Məməlilər",
+    "filterCanines": "İt cinsi",
+    "filterFelines": "Pişik cinsi"
+  },
+  "detail": {
+    "frequencies": "Qovan tezliklər",
+    "about": "Bu heyvan haqqında",
+    "activeSeason": "Aktiv mövsüm",
+    "playTone": "Hz tonunu çal",
+    "stopTone": "Dayandır",
+    "dangerLow": "Aşağı təhlükə",
+    "dangerMedium": "Orta təhlükə",
+    "dangerHigh": "Yüksək təhlükə",
+    "funFact": "Maraqlı fakt",
+    "flashDistract": "Diqqəti dağıt",
+    "flashStop": "İşığı dayandır",
+    "flashUnavailable": "Bu cihazda fənər mövcud deyil",
+    "topCountries": "Əsas Ölkələr",
+    "riskGroups": "Risk Qrupları",
+    "riskChildren": "Uşaqlar",
+    "riskElderly": "Yaşlılar",
+    "riskAdults": "Böyüklər",
+    "riskOutdoors": "Açıq hava",
+    "mainContinents": "Əsas Qitələr",
+    "dangerousAgeGroups": "Həssas Yaş Qrupları"
+  },
+  "map": {
+    "title": "Yaşayış xəritəsi",
+    "viewDetails": "Ətraflı bax",
+    "searchAnimal": "Heyvan axtar",
+    "filterLabel": "Kateqoriya",
+    "clusterLabel": "heyvan"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "languageSubtitle": "Tətbiq dilini seçin",
+    "about": "Haqqında",
+    "version": "Versiya",
+    "appearanceSection": "GÖRÜNÜŞ",
+    "darkMode": "Qara rejim",
+    "darkModeSubtitle": "Həmişə aktiv — açıq hava üçün optimallaşdırılıb",
+    "darkModeActive": "Aktiv",
+    "audioSection": "SɘS",
+    "tonePlacback": "Ton oxutma",
+    "tonePlaybackSubtitle": "Qovma tezliyə sahib xəlis sinus dalğası",
+    "loopMode": "Dövr rejimi",
+    "loopModeSubtitle": "Dayandırılana qədər fasilasız təkrar",
+    "languageSection": "DİL",
+    "footer": "Təbiət səvərləri üçün hazırlandı 🌿"
+  },
+  "categories": {
+    "insect": "Həşərat",
+    "reptile": "Sürünən",
+    "mammal": "Məməli",
+    "canine": "İt cinsi",
+    "feline": "Pişik cinsi"
+  },
+  "months": {
+    "jan": "Yan",
+    "feb": "Fev",
+    "mar": "Mar",
+    "apr": "Apr",
+    "may": "May",
+    "jun": "İyn",
+    "jul": "İyl",
+    "aug": "Avq",
+    "sep": "Sen",
+    "oct": "Okt",
+    "nov": "Noy",
+    "dec": "Dek"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "ريبيلو",
+    "tagline": "احمِ بالهرتز، ابقَ في الطبيعة"
+  },
+  "nav": {
+    "discover": "اكتشف",
+    "search": "بحث",
+    "map": "خريطة",
+    "settings": "الإعدادات"
+  },
+  "discover": {
+    "title": "مخاطر اليوم",
+    "swipeHint": "اسحب للتالي",
+    "tapHint": "انقر للتفاصيل"
+  },
+  "search": {
+    "placeholder": "ابحث عن حيوان...",
+    "noResults": "لم يتم العثور على حيوانات",
+    "filterAll": "الكل",
+    "filterInsects": "الحشرات",
+    "filterReptiles": "الزواحف",
+    "filterMammals": "الثدييات",
+    "filterCanines": "الكلاب",
+    "filterFelines": "القطط"
+  },
+  "detail": {
+    "frequencies": "ترددات الطرد",
+    "about": "عن هذا الحيوان",
+    "activeSeason": "الموسم النشط",
+    "playTone": "تشغيل نبرة هرتز",
+    "stopTone": "إيقاف",
+    "dangerLow": "خطر منخفض",
+    "dangerMedium": "خطر متوسط",
+    "dangerHigh": "خطر مرتفع",
+    "funFact": "حقيقة ممتعة",
+    "flashDistract": "وميض لتشتيت الانتباه",
+    "flashStop": "إيقاف الوميض",
+    "flashUnavailable": "المصباح غير متاح على هذا الجهاز",
+    "topCountries": "أكثر الدول انتشاراً",
+    "riskGroups": "المخاطر حسب الفئة",
+    "riskChildren": "الأطفال",
+    "riskElderly": "كبار السن",
+    "riskAdults": "البالغون",
+    "riskOutdoors": "في الهواء الطلق",
+    "mainContinents": "القارات الرئيسية",
+    "dangerousAgeGroups": "الفئات العمرية الضعيفة"
+  },
+  "map": {
+    "title": "خريطة الموئل",
+    "viewDetails": "عرض التفاصيل",
+    "searchAnimal": "ابحث عن حيوان",
+    "filterLabel": "الفئة",
+    "clusterLabel": "حيوانات"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "language": "اللغة",
+    "languageSubtitle": "اختر لغة التطبيق",
+    "about": "حول",
+    "version": "الإصدار",
+    "appearanceSection": "المظهر",
+    "darkMode": "الوضع الداكن",
+    "darkModeSubtitle": "دائماً مفعّل — محسّن للاستخدام في الهواء الطلق",
+    "darkModeActive": "نشط",
+    "audioSection": "الصوت",
+    "tonePlacback": "تشغيل النغمة",
+    "tonePlaybackSubtitle": "موجة جيبية نقية عند تردد الطرد الرئيسي",
+    "loopMode": "وضع التكرار",
+    "loopModeSubtitle": "يتكرّر بسلاسة حتى يتوقف",
+    "languageSection": "اللغة",
+    "footer": "صُنع لعشاق الطبيعة 🌿"
+  },
+  "categories": {
+    "insect": "حشرة",
+    "reptile": "زاحف",
+    "mammal": "ثديي",
+    "canine": "كلب",
+    "feline": "قط"
+  },
+  "months": {
+    "jan": "يناير",
+    "feb": "فبراير",
+    "mar": "مارس",
+    "apr": "أبريل",
+    "may": "مايو",
+    "jun": "يونيو",
+    "jul": "يوليو",
+    "aug": "أغسطس",
+    "sep": "سبتمبر",
+    "oct": "أكتوبر",
+    "nov": "نوفمبر",
+    "dec": "ديسمبر"
+  }
+}

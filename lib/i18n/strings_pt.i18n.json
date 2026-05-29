@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Proteja com Hz, fique na natureza"
+  },
+  "nav": {
+    "discover": "Descobrir",
+    "search": "Pesquisar",
+    "map": "Mapa",
+    "settings": "Configurações"
+  },
+  "discover": {
+    "title": "Perigos de hoje",
+    "swipeHint": "Deslize para o próximo",
+    "tapHint": "Toque para detalhes"
+  },
+  "search": {
+    "placeholder": "Pesquisar animais...",
+    "noResults": "Nenhum animal encontrado",
+    "filterAll": "Todos",
+    "filterInsects": "Insetos",
+    "filterReptiles": "Répteis",
+    "filterMammals": "Mamíferos",
+    "filterCanines": "Canídeos",
+    "filterFelines": "Felídeos"
+  },
+  "detail": {
+    "frequencies": "Frequências repelentes",
+    "about": "Sobre este animal",
+    "activeSeason": "Temporada ativa",
+    "playTone": "Reproduzir tom Hz",
+    "stopTone": "Parar",
+    "dangerLow": "Perigo baixo",
+    "dangerMedium": "Perigo médio",
+    "dangerHigh": "Perigo alto",
+    "funFact": "Curiosidade",
+    "flashDistract": "Flash para distrair",
+    "flashStop": "Parar flash",
+    "flashUnavailable": "Lanterna não disponível neste dispositivo",
+    "topCountries": "Principais países",
+    "riskGroups": "Risco por grupo",
+    "riskChildren": "Crianças",
+    "riskElderly": "Idosos",
+    "riskAdults": "Adultos",
+    "riskOutdoors": "Ao ar livre",
+    "mainContinents": "Principais continentes",
+    "dangerousAgeGroups": "Faixas etárias vulneráveis"
+  },
+  "map": {
+    "title": "Mapa de habitats",
+    "viewDetails": "Ver detalhes",
+    "searchAnimal": "Pesquisar animal",
+    "filterLabel": "Categoria",
+    "clusterLabel": "animais"
+  },
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma",
+    "languageSubtitle": "Selecionar idioma",
+    "about": "Sobre",
+    "version": "Versão",
+    "appearanceSection": "APARÊNCIA",
+    "darkMode": "Modo escuro",
+    "darkModeSubtitle": "Sempre ativo — otimizado para uso ao ar livre",
+    "darkModeActive": "Ativo",
+    "audioSection": "AUDIO",
+    "tonePlacback": "Reprodução de tom",
+    "tonePlaybackSubtitle": "Onda senoidal pura na frequência de repulsão principal",
+    "loopMode": "Modo repetição",
+    "loopModeSubtitle": "Repete continuamente até ser parado",
+    "languageSection": "IDIOMA",
+    "footer": "Feito para amantes da natureza 🌿"
+  },
+  "categories": {
+    "insect": "Inseto",
+    "reptile": "Réptil",
+    "mammal": "Mamífero",
+    "canine": "Canídeo",
+    "feline": "Felídeo"
+  },
+  "months": {
+    "jan": "Jan",
+    "feb": "Fev",
+    "mar": "Mar",
+    "apr": "Abr",
+    "may": "Mai",
+    "jun": "Jun",
+    "jul": "Jul",
+    "aug": "Ago",
+    "sep": "Set",
+    "oct": "Out",
+    "nov": "Nov",
+    "dec": "Dez"
+  }
+}

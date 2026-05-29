@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Hz ile koru, doğada kal"
+  },
+  "nav": {
+    "discover": "Keşfet",
+    "search": "Ara",
+    "map": "Harita",
+    "settings": "Ayarlar"
+  },
+  "discover": {
+    "title": "Bugünün tehlikeleri",
+    "swipeHint": "Sonraki için kaydırın",
+    "tapHint": "Detaylar için dokunun"
+  },
+  "search": {
+    "placeholder": "Hayvan ara...",
+    "noResults": "Hayvan bulunamadı",
+    "filterAll": "Tümü",
+    "filterInsects": "Böcekler",
+    "filterReptiles": "Sürüngenler",
+    "filterMammals": "Memeliler",
+    "filterCanines": "Köpekler",
+    "filterFelines": "Kediler"
+  },
+  "detail": {
+    "frequencies": "Uzaklaştırma Frekansları",
+    "about": "Bu hayvan hakkında",
+    "activeSeason": "Aktif Mevsim",
+    "playTone": "Hz Tonu Çal",
+    "stopTone": "Durdur",
+    "dangerLow": "Düşük Tehlike",
+    "dangerMedium": "Orta Tehlike",
+    "dangerHigh": "Yüksek Tehlike",
+    "funFact": "İlginç Bilgi",
+    "flashDistract": "Dikkat Dağıtmak İçin Işık",
+    "flashStop": "Işığı Durdur",
+    "flashUnavailable": "Bu cihazda fener mevcut değil",
+    "topCountries": "En Çok Bulunduğu Ülkeler",
+    "riskGroups": "Gruplara Göre Risk",
+    "riskChildren": "Çocuklar",
+    "riskElderly": "Yaşlılar",
+    "riskAdults": "Yetişkinler",
+    "riskOutdoors": "Açık Havada Olanlar",
+    "mainContinents": "Ana Kıtalar",
+    "dangerousAgeGroups": "Risk Altındaki Yaş Grupları"
+  },
+  "map": {
+    "title": "Yaşam Alanı Haritası",
+    "viewDetails": "Detayları Gör",
+    "searchAnimal": "Hayvan ara",
+    "filterLabel": "Kategori",
+    "clusterLabel": "hayvan"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "languageSubtitle": "Uygulama dilini seçin",
+    "about": "Hakkında",
+    "version": "Sürüm",
+    "appearanceSection": "GÖRÜNÜM",
+    "darkMode": "Karanlık Mod",
+    "darkModeSubtitle": "Her zaman açık — açık hava kullanımı için optimize edildi",
+    "darkModeActive": "Aktif",
+    "audioSection": "SES",
+    "tonePlacback": "Ton oynatma",
+    "tonePlaybackSubtitle": "Birincil uzaklaştırma frekansında saf sinüs dalgası",
+    "loopMode": "Döngü modu",
+    "loopModeSubtitle": "Durdurulana kadar kesintisiz tekrar",
+    "languageSection": "DİL",
+    "footer": "Doğa severler için yapıldı 🌿"
+  },
+  "categories": {
+    "insect": "Böcek",
+    "reptile": "Sürüngen",
+    "mammal": "Memeli",
+    "canine": "Köpek",
+    "feline": "Kedi"
+  },
+  "months": {
+    "jan": "Oca",
+    "feb": "Şub",
+    "mar": "Mar",
+    "apr": "Nis",
+    "may": "May",
+    "jun": "Haz",
+    "jul": "Tem",
+    "aug": "Ağu",
+    "sep": "Eyl",
+    "oct": "Eki",
+    "nov": "Kas",
+    "dec": "Ara"
+  }
+}

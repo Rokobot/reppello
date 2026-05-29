@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Mit Hz schützen, in der Natur bleiben"
+  },
+  "nav": {
+    "discover": "Entdecken",
+    "search": "Suchen",
+    "map": "Karte",
+    "settings": "Einstellungen"
+  },
+  "discover": {
+    "title": "Heutige Gefahren",
+    "swipeHint": "Wischen für das Nächste",
+    "tapHint": "Tippen für Details"
+  },
+  "search": {
+    "placeholder": "Tiere suchen...",
+    "noResults": "Keine Tiere gefunden",
+    "filterAll": "Alle",
+    "filterInsects": "Insekten",
+    "filterReptiles": "Reptilien",
+    "filterMammals": "Säugetiere",
+    "filterCanines": "Hunde",
+    "filterFelines": "Katzen"
+  },
+  "detail": {
+    "frequencies": "Abwehrfrequenzen",
+    "about": "Über dieses Tier",
+    "activeSeason": "Aktive Saison",
+    "playTone": "Hz-Ton abspielen",
+    "stopTone": "Stopp",
+    "dangerLow": "Geringe Gefahr",
+    "dangerMedium": "Mittlere Gefahr",
+    "dangerHigh": "Hohe Gefahr",
+    "funFact": "Wissenswertes",
+    "flashDistract": "Licht zur Ablenkung",
+    "flashStop": "Licht stoppen",
+    "flashUnavailable": "Taschenlampe auf diesem Gerät nicht verfügbar",
+    "topCountries": "Top-Länder",
+    "riskGroups": "Risiko nach Gruppe",
+    "riskChildren": "Kinder",
+    "riskElderly": "Senioren",
+    "riskAdults": "Erwachsene",
+    "riskOutdoors": "Im Freien",
+    "mainContinents": "Hauptkontinente",
+    "dangerousAgeGroups": "Gefährdete Altersgruppen"
+  },
+  "map": {
+    "title": "Habitatkarte",
+    "viewDetails": "Details anzeigen",
+    "searchAnimal": "Tier suchen",
+    "filterLabel": "Kategorie",
+    "clusterLabel": "Tiere"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "languageSubtitle": "App-Sprache auswählen",
+    "about": "Über",
+    "version": "Version",
+    "appearanceSection": "ERSCHEINUNGSBILD",
+    "darkMode": "Dunkler Modus",
+    "darkModeSubtitle": "Immer aktiv — für den Außenbereich optimiert",
+    "darkModeActive": "Aktiv",
+    "audioSection": "AUDIO",
+    "tonePlacback": "Tonwiedergabe",
+    "tonePlaybackSubtitle": "Reine Sinuswelle bei Primär-Abwehrfrequenz",
+    "loopMode": "Schleifenmodus",
+    "loopModeSubtitle": "Wird nahtlos wiederholt bis zum Stopp",
+    "languageSection": "SPRACHE",
+    "footer": "Für Naturliebhaber gemacht 🌿"
+  },
+  "categories": {
+    "insect": "Insekt",
+    "reptile": "Reptil",
+    "mammal": "Säugetier",
+    "canine": "Hund",
+    "feline": "Katze"
+  },
+  "months": {
+    "jan": "Jan",
+    "feb": "Feb",
+    "mar": "Mär",
+    "apr": "Apr",
+    "may": "Mai",
+    "jun": "Jun",
+    "jul": "Jul",
+    "aug": "Aug",
+    "sep": "Sep",
+    "oct": "Okt",
+    "nov": "Nov",
+    "dec": "Dez"
+  }
+}

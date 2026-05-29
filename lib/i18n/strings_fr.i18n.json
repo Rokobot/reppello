@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Protégez par Hz, restez en nature"
+  },
+  "nav": {
+    "discover": "Découvrir",
+    "search": "Rechercher",
+    "map": "Carte",
+    "settings": "Paramètres"
+  },
+  "discover": {
+    "title": "Menaces du jour",
+    "swipeHint": "Glissez pour le suivant",
+    "tapHint": "Appuyez pour les détails"
+  },
+  "search": {
+    "placeholder": "Rechercher des animaux...",
+    "noResults": "Aucun animal trouvé",
+    "filterAll": "Tous",
+    "filterInsects": "Insectes",
+    "filterReptiles": "Reptiles",
+    "filterMammals": "Mammifères",
+    "filterCanines": "Canidés",
+    "filterFelines": "Félidés"
+  },
+  "detail": {
+    "frequencies": "Fréquences répulsives",
+    "about": "À propos de cet animal",
+    "activeSeason": "Saison active",
+    "playTone": "Jouer la tonalité Hz",
+    "stopTone": "Arrêter",
+    "dangerLow": "Danger faible",
+    "dangerMedium": "Danger moyen",
+    "dangerHigh": "Danger élevé",
+    "funFact": "Le saviez-vous ?",
+    "flashDistract": "Flash pour distraire",
+    "flashStop": "Arrêter le flash",
+    "flashUnavailable": "Lampe de poche non disponible sur cet appareil",
+    "topCountries": "Pays principaux",
+    "riskGroups": "Risque par groupe",
+    "riskChildren": "Enfants",
+    "riskElderly": "Personnes âgées",
+    "riskAdults": "Adultes",
+    "riskOutdoors": "En plein air",
+    "mainContinents": "Continents principaux",
+    "dangerousAgeGroups": "Groupes d'âge vulnérables"
+  },
+  "map": {
+    "title": "Carte des habitats",
+    "viewDetails": "Voir les détails",
+    "searchAnimal": "Rechercher un animal",
+    "filterLabel": "Catégorie",
+    "clusterLabel": "animaux"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "languageSubtitle": "Choisir la langue",
+    "about": "À propos",
+    "version": "Version",
+    "appearanceSection": "APPARENCE",
+    "darkMode": "Mode sombre",
+    "darkModeSubtitle": "Toujours actif — optimisé pour une utilisation en extérieur",
+    "darkModeActive": "Actif",
+    "audioSection": "AUDIO",
+    "tonePlacback": "Lecture du ton",
+    "tonePlaybackSubtitle": "Onde sinusoïdale pure à la fréquence de répulsion principale",
+    "loopMode": "Mode boucle",
+    "loopModeSubtitle": "Se répète sans interruption jusqu'à l'arrêt",
+    "languageSection": "LANGUE",
+    "footer": "Fait pour les amoureux de la nature 🌿"
+  },
+  "categories": {
+    "insect": "Insecte",
+    "reptile": "Reptile",
+    "mammal": "Mammifère",
+    "canine": "Canidé",
+    "feline": "Félidé"
+  },
+  "months": {
+    "jan": "Jan",
+    "feb": "Fév",
+    "mar": "Mar",
+    "apr": "Avr",
+    "may": "Mai",
+    "jun": "Jun",
+    "jul": "Jul",
+    "aug": "Aoû",
+    "sep": "Sep",
+    "oct": "Oct",
+    "nov": "Nov",
+    "dec": "Déc"
+  }
+}

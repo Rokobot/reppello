@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Protect with Hz, stay in nature"
+  },
+  "nav": {
+    "discover": "Discover",
+    "search": "Search",
+    "map": "Map",
+    "settings": "Settings"
+  },
+  "discover": {
+    "title": "Today's hazards",
+    "swipeHint": "Swipe for next",
+    "tapHint": "Tap for details"
+  },
+  "search": {
+    "placeholder": "Search animals...",
+    "noResults": "No animals found",
+    "filterAll": "All",
+    "filterInsects": "Insects",
+    "filterReptiles": "Reptiles",
+    "filterMammals": "Mammals",
+    "filterCanines": "Canines",
+    "filterFelines": "Felines"
+  },
+  "detail": {
+    "frequencies": "Repelling Frequencies",
+    "about": "About this animal",
+    "activeSeason": "Active Season",
+    "playTone": "Play Hz Tone",
+    "stopTone": "Stop",
+    "dangerLow": "Low Danger",
+    "dangerMedium": "Medium Danger",
+    "dangerHigh": "High Danger",
+    "funFact": "Fun Fact",
+    "flashDistract": "Flash to Distract",
+    "flashStop": "Stop Flash",
+    "flashUnavailable": "Torch not available on this device",
+    "topCountries": "Top Countries",
+    "riskGroups": "Risk by Group",
+    "riskChildren": "Children",
+    "riskElderly": "Elderly",
+    "riskAdults": "Adults",
+    "riskOutdoors": "Outdoors",
+    "mainContinents": "Main Continents",
+    "dangerousAgeGroups": "Vulnerable Age Groups"
+  },
+  "map": {
+    "title": "Habitat Map",
+    "viewDetails": "View Details",
+    "searchAnimal": "Search animal",
+    "filterLabel": "Category",
+    "clusterLabel": "animals"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languageSubtitle": "Select app language",
+    "about": "About",
+    "version": "Version",
+    "appearanceSection": "APPEARANCE",
+    "darkMode": "Dark Mode",
+    "darkModeSubtitle": "Always on — optimised for outdoor use",
+    "darkModeActive": "Active",
+    "audioSection": "AUDIO",
+    "tonePlacback": "Tone playback",
+    "tonePlaybackSubtitle": "Pure sine wave at primary repel frequency",
+    "loopMode": "Loop mode",
+    "loopModeSubtitle": "Seamlessly loops until stopped",
+    "languageSection": "LANGUAGE",
+    "footer": "Built for nature lovers 🌿"
+  },
+  "categories": {
+    "insect": "Insect",
+    "reptile": "Reptile",
+    "mammal": "Mammal",
+    "canine": "Canine",
+    "feline": "Feline"
+  },
+  "months": {
+    "jan": "Jan",
+    "feb": "Feb",
+    "mar": "Mar",
+    "apr": "Apr",
+    "may": "May",
+    "jun": "Jun",
+    "jul": "Jul",
+    "aug": "Aug",
+    "sep": "Sep",
+    "oct": "Oct",
+    "nov": "Nov",
+    "dec": "Dec"
+  }
+}

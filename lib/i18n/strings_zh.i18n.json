@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "赫兹频率守护，亲近大自然"
+  },
+  "nav": {
+    "discover": "发现",
+    "search": "搜索",
+    "map": "地图",
+    "settings": "设置"
+  },
+  "discover": {
+    "title": "今日威胁",
+    "swipeHint": "滑动查看下一个",
+    "tapHint": "点击查看详情"
+  },
+  "search": {
+    "placeholder": "搜索动物...",
+    "noResults": "未找到动物",
+    "filterAll": "全部",
+    "filterInsects": "昆虫",
+    "filterReptiles": "爬行动物",
+    "filterMammals": "哺乳动物",
+    "filterCanines": "犬类",
+    "filterFelines": "猫类"
+  },
+  "detail": {
+    "frequencies": "驱赶频率",
+    "about": "关于此动物",
+    "activeSeason": "活跃季节",
+    "playTone": "播放Hz音调",
+    "stopTone": "停止",
+    "dangerLow": "低危险",
+    "dangerMedium": "中危险",
+    "dangerHigh": "高危险",
+    "funFact": "趣味知识",
+    "flashDistract": "闪光分散注意力",
+    "flashStop": "停止闪光",
+    "flashUnavailable": "此设备不支持手电筒",
+    "topCountries": "主要分布国家",
+    "riskGroups": "按人群划分的风险",
+    "riskChildren": "儿童",
+    "riskElderly": "老年人",
+    "riskAdults": "成年人",
+    "riskOutdoors": "户外活动者",
+    "mainContinents": "主要分布大洲",
+    "dangerousAgeGroups": "易受害年龄段"
+  },
+  "map": {
+    "title": "栖息地地图",
+    "viewDetails": "查看详情",
+    "searchAnimal": "搜索动物",
+    "filterLabel": "类别",
+    "clusterLabel": "动物"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "languageSubtitle": "选择应用语言",
+    "about": "关于",
+    "version": "版本",
+    "appearanceSection": "外观",
+    "darkMode": "深色模式",
+    "darkModeSubtitle": "始终开启 — 专为户外使用优化",
+    "darkModeActive": "已开启",
+    "audioSection": "音频",
+    "tonePlacback": "音调播放",
+    "tonePlaybackSubtitle": "主驱递频率的纯正弦波",
+    "loopMode": "循环模式",
+    "loopModeSubtitle": "停止前无缝循环播放",
+    "languageSection": "语言",
+    "footer": "为大自然爱好者打造 🌿"
+  },
+  "categories": {
+    "insect": "昆虫",
+    "reptile": "爬行动物",
+    "mammal": "哺乳动物",
+    "canine": "犬类",
+    "feline": "猫类"
+  },
+  "months": {
+    "jan": "1月",
+    "feb": "2月",
+    "mar": "3月",
+    "apr": "4月",
+    "may": "5月",
+    "jun": "6月",
+    "jul": "7月",
+    "aug": "8月",
+    "sep": "9月",
+    "oct": "10月",
+    "nov": "11月",
+    "dec": "12月"
+  }
+}

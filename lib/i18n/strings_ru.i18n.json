@@ -1,0 +1,95 @@
+{
+  "app": {
+    "name": "Repello",
+    "tagline": "Защита Hz, жизнь на природе"
+  },
+  "nav": {
+    "discover": "Обзор",
+    "search": "Поиск",
+    "map": "Карта",
+    "settings": "Настройки"
+  },
+  "discover": {
+    "title": "Угрозы сегодня",
+    "swipeHint": "Листайте для следующего",
+    "tapHint": "Нажмите для деталей"
+  },
+  "search": {
+    "placeholder": "Поиск животных...",
+    "noResults": "Животные не найдены",
+    "filterAll": "Все",
+    "filterInsects": "Насекомые",
+    "filterReptiles": "Рептилии",
+    "filterMammals": "Млекопитающие",
+    "filterCanines": "Собачьи",
+    "filterFelines": "Кошачьи"
+  },
+  "detail": {
+    "frequencies": "Отпугивающие частоты",
+    "about": "Об этом животном",
+    "activeSeason": "Активный сезон",
+    "playTone": "Воспроизвести тон Hz",
+    "stopTone": "Остановить",
+    "dangerLow": "Низкая опасность",
+    "dangerMedium": "Средняя опасность",
+    "dangerHigh": "Высокая опасность",
+    "funFact": "Интересный факт",
+    "flashDistract": "Вспышка для отвлечения",
+    "flashStop": "Остановить вспышку",
+    "flashUnavailable": "Фонарик недоступен на этом устройстве",
+    "topCountries": "Основные страны",
+    "riskGroups": "Риск по группам",
+    "riskChildren": "Дети",
+    "riskElderly": "Пожилые",
+    "riskAdults": "Взрослые",
+    "riskOutdoors": "На открытом воздухе",
+    "mainContinents": "Основные континенты",
+    "dangerousAgeGroups": "Уязвимые возрастные группы"
+  },
+  "map": {
+    "title": "Карта обитания",
+    "viewDetails": "Подробнее",
+    "searchAnimal": "Поиск животного",
+    "filterLabel": "Категория",
+    "clusterLabel": "животных"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "languageSubtitle": "Выберите язык приложения",
+    "about": "О приложении",
+    "version": "Версия",
+    "appearanceSection": "ВНЕШНИЙ ВИД",
+    "darkMode": "Тёмный режим",
+    "darkModeSubtitle": "Всегда включён — оптимизирован для использования на открытом воздухе",
+    "darkModeActive": "Активно",
+    "audioSection": "АУДИО",
+    "tonePlacback": "Воспроизведение тона",
+    "tonePlaybackSubtitle": "Чистая синусоида на основной частоте отпугивания",
+    "loopMode": "Режим повтора",
+    "loopModeSubtitle": "Непрерывно повторяется до остановки",
+    "languageSection": "ЯЗЫК",
+    "footer": "Создано для любителей природы 🌿"
+  },
+  "categories": {
+    "insect": "Насекомое",
+    "reptile": "Рептилия",
+    "mammal": "Млекопитающее",
+    "canine": "Собака",
+    "feline": "Кошка"
+  },
+  "months": {
+    "jan": "Янв",
+    "feb": "Фев",
+    "mar": "Мар",
+    "apr": "Апр",
+    "may": "Май",
+    "jun": "Июн",
+    "jul": "Июл",
+    "aug": "Авг",
+    "sep": "Сен",
+    "oct": "Окт",
+    "nov": "Ноя",
+    "dec": "Дек"
+  }
+}
