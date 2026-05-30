@@ -7,16 +7,23 @@
     "discover": "Discover",
     "search": "Search",
     "map": "Map",
-    "settings": "Settings"
+    "settings": "Settings",
+    "previous": "Previous",
+    "next": "Next"
   },
   "discover": {
     "title": "Today's hazards",
     "swipeHint": "Swipe for next",
-    "tapHint": "Tap for details"
+    "tapHint": "Tap for details",
+    "loading": "Loading...",
+    "locationFallback": "Location unavailable"
   },
   "search": {
     "placeholder": "Search animals...",
     "noResults": "No animals found",
+    "tryDifferent": "Try a different search or filter",
+    "resultOne": "result",
+    "resultMany": "results",
     "filterAll": "All",
     "filterInsects": "Insects",
     "filterReptiles": "Reptiles",
@@ -44,7 +51,9 @@
     "riskAdults": "Adults",
     "riskOutdoors": "Outdoors",
     "mainContinents": "Main Continents",
-    "dangerousAgeGroups": "Vulnerable Age Groups"
+    "dangerousAgeGroups": "Vulnerable Age Groups",
+    "repelTimer": "Repel Timer",
+    "timerStart": "Start"
   },
   "map": {
     "title": "Habitat Map",
@@ -77,6 +86,43 @@
     "mammal": "Mammal",
     "canine": "Canine",
     "feline": "Feline"
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next",
+    "start": "Get Started",
+    "page1Title": "Harm-Free Protection",
+    "page1Desc": "Stay away from chemicals! Repel animals and insects without harming them — using only safe ultrasonic sound waves.",
+    "page2Title": "Smart AI Scanner",
+    "page2Desc": "Don't know the animal species? Photograph it with your camera, let artificial intelligence identify it and automatically select the most effective frequency.",
+    "page3Title": "Non-Stop Protection",
+    "page3Desc": "Set the timer and run the app in the background. While you sleep or walk, the app silently keeps protecting you."
+  },
+  "aiScan": {
+    "title": "AI Scan",
+    "subtitle": "Identify the animal from a wound photo",
+    "idleTitle": "Photograph the wound",
+    "idleDesc": "Point your camera at a bite, sting or scratch mark.\nRepello AI will identify which animal caused it.",
+    "chipMedAdvice": "Med advice",
+    "chipFastAnalysis": "Fast analysis",
+    "cameraBtn": "Take with camera",
+    "galleryBtn": "Choose from gallery",
+    "scanningTitle": "Analysing wound...",
+    "scanningSubtitle": "Repello AI working",
+    "recognisedBadge": "Recognised",
+    "stopTone": "Stop",
+    "playTone": "▶  Play ${hz} Tone",
+    "medsTitle": "Recommended medications",
+    "medsSubtitle": "Generally recommended by physicians",
+    "disclaimerTitle": "⚠️  Always confirm at a pharmacy!",
+    "disclaimerBody": "This information is for initial guidance only. Always consult a pharmacist or doctor before taking any medication.",
+    "detailsBtn": "Details",
+    "retryBtn": "Retry",
+    "notFoundTitle": "Wound type not identified",
+    "notFoundSubtitle": "Try photographing closer, in better lighting",
+    "errorTitle": "An error occurred",
+    "errorSubtitle": "Check your internet connection",
+    "retryBtnFull": "Try again"
   },
   "months": {
     "jan": "Jan",

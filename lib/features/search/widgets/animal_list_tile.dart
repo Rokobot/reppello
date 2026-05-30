@@ -61,6 +61,8 @@ class _Avatar extends StatelessWidget {
     'deer': 'assets/animals/deer_image.png',
     'rat': 'assets/animals/rat_image.png',
     'crow': 'assets/animals/crow_image.png',
+    'grass-snake': 'assets/animals/grass_snake.png',
+    'mole': 'assets/animals/mole_image.png',
   };
 
   @override

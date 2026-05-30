@@ -7,16 +7,23 @@
     "discover": "Entdecken",
     "search": "Suchen",
     "map": "Karte",
-    "settings": "Einstellungen"
+    "settings": "Einstellungen",
+    "previous": "Zurück",
+    "next": "Weiter"
   },
   "discover": {
     "title": "Heutige Gefahren",
     "swipeHint": "Wischen für das Nächste",
-    "tapHint": "Tippen für Details"
+    "tapHint": "Tippen für Details",
+    "loading": "Wird geladen...",
+    "locationFallback": "Standort nicht verfügbar"
   },
   "search": {
     "placeholder": "Tiere suchen...",
     "noResults": "Keine Tiere gefunden",
+    "tryDifferent": "Andere Suche oder Filter versuchen",
+    "resultOne": "Ergebnis",
+    "resultMany": "Ergebnisse",
     "filterAll": "Alle",
     "filterInsects": "Insekten",
     "filterReptiles": "Reptilien",
@@ -44,7 +51,9 @@
     "riskAdults": "Erwachsene",
     "riskOutdoors": "Im Freien",
     "mainContinents": "Hauptkontinente",
-    "dangerousAgeGroups": "Gefährdete Altersgruppen"
+    "dangerousAgeGroups": "Gefährdete Altersgruppen",
+    "repelTimer": "Abwehr-Timer",
+    "timerStart": "Start"
   },
   "map": {
     "title": "Habitatkarte",
@@ -77,6 +86,43 @@
     "mammal": "Säugetier",
     "canine": "Hund",
     "feline": "Katze"
+  },
+  "onboarding": {
+    "skip": "Überspringen",
+    "next": "Weiter",
+    "start": "Loslegen",
+    "page1Title": "Schadlose Schutzwirkung",
+    "page1Desc": "Weg von Chemikalien! Vertreiben Sie Tiere und Insekten ohne Schaden – nur mit harmlosen Ultraschallwellen.",
+    "page2Title": "Smarter AI-Scanner",
+    "page2Desc": "Sie kennen die Tierart nicht? Fotografieren Sie es mit der Kamera, die KI bestimmt die Art und wählt automatisch die effektivste Frequenz.",
+    "page3Title": "Ununterbrochener Schutz",
+    "page3Desc": "Stellen Sie den Timer ein und lassen Sie die App im Hintergrund laufen. Während Sie schlafen oder spazieren gehen, schützt die App Sie lautlos weiter."
+  },
+  "aiScan": {
+    "title": "AI-Scan",
+    "subtitle": "Tier anhand eines Wundfotos identifizieren",
+    "idleTitle": "Wunde fotografieren",
+    "idleDesc": "Richte die Kamera auf einen Biss, Stich oder Kratzer.\nRepello AI erkennt, welches Tier dies verursacht hat.",
+    "chipMedAdvice": "Medikamentenhinweis",
+    "chipFastAnalysis": "Schnellanalyse",
+    "cameraBtn": "Mit Kamera aufnehmen",
+    "galleryBtn": "Aus Galerie wählen",
+    "scanningTitle": "Wunde wird analysiert...",
+    "scanningSubtitle": "Repello AI arbeitet",
+    "recognisedBadge": "Erkannt",
+    "stopTone": "Stopp",
+    "playTone": "▶  ${hz} Ton abspielen",
+    "medsTitle": "Empfohlene Medikamente",
+    "medsSubtitle": "Allgemein von Ärzten empfohlen",
+    "disclaimerTitle": "⚠️  Unbedingt in der Apotheke bestätigen!",
+    "disclaimerBody": "Diese Information dient nur als erste Orientierung. Konsultieren Sie vor der Einnahme von Medikamenten unbedingt einen Apotheker oder Arzt.",
+    "detailsBtn": "Details",
+    "retryBtn": "Erneut",
+    "notFoundTitle": "Wundtyp nicht erkannt",
+    "notFoundSubtitle": "Versuchen Sie es näher und bei besserem Licht",
+    "errorTitle": "Ein Fehler ist aufgetreten",
+    "errorSubtitle": "Überprüfen Sie Ihre Internetverbindung",
+    "retryBtnFull": "Erneut versuchen"
   },
   "months": {
     "jan": "Jan",

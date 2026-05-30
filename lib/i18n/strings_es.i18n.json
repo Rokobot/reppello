@@ -7,16 +7,23 @@
     "discover": "Descubrir",
     "search": "Buscar",
     "map": "Mapa",
-    "settings": "Ajustes"
+    "settings": "Ajustes",
+    "previous": "Anterior",
+    "next": "Siguiente"
   },
   "discover": {
     "title": "Amenazas de hoy",
     "swipeHint": "Desliza para el siguiente",
-    "tapHint": "Toca para detalles"
+    "tapHint": "Toca para detalles",
+    "loading": "Cargando...",
+    "locationFallback": "Ubicación no disponible"
   },
   "search": {
     "placeholder": "Buscar animales...",
     "noResults": "No se encontraron animales",
+    "tryDifferent": "Prueba otra búsqueda o filtro",
+    "resultOne": "resultado",
+    "resultMany": "resultados",
     "filterAll": "Todos",
     "filterInsects": "Insectos",
     "filterReptiles": "Reptiles",
@@ -44,7 +51,9 @@
     "riskAdults": "Adultos",
     "riskOutdoors": "Al aire libre",
     "mainContinents": "Continentes principales",
-    "dangerousAgeGroups": "Grupos de edad vulnerables"
+    "dangerousAgeGroups": "Grupos de edad vulnerables",
+    "repelTimer": "Temporizador repelente",
+    "timerStart": "Iniciar"
   },
   "map": {
     "title": "Mapa de hábitats",
@@ -77,6 +86,43 @@
     "mammal": "Mamífero",
     "canine": "Cánido",
     "feline": "Félido"
+  },
+  "onboarding": {
+    "skip": "Omitir",
+    "next": "Siguiente",
+    "start": "Empezar",
+    "page1Title": "Protección Sin Daños",
+    "page1Desc": "¡Aléjate de los químicos! Repele animales e insectos sin hacerles daño — solo con ondas ultrasónicas inofensivas.",
+    "page2Title": "Escáner IA Inteligente",
+    "page2Desc": "¿No conoces la especie? Fotografíala con la cámara, la IA identifica la especie y selecciona automáticamente la frecuencia más efectiva.",
+    "page3Title": "Protección Continua",
+    "page3Desc": "Configura el temporizador y ejecuta la app en segundo plano. Mientras duermes o paseas, la app te protege en silencio."
+  },
+  "aiScan": {
+    "title": "Escáner IA",
+    "subtitle": "Identifica el animal por una foto de la herida",
+    "idleTitle": "Fotografía la herida",
+    "idleDesc": "Apunta la cámara a una mordedura, picadura o arañazo.\nRepello IA identificará qué animal lo causó.",
+    "chipMedAdvice": "Consejo de medicamento",
+    "chipFastAnalysis": "Análisis rápido",
+    "cameraBtn": "Capturar con cámara",
+    "galleryBtn": "Elegir de galería",
+    "scanningTitle": "Analizando herida...",
+    "scanningSubtitle": "Repello IA trabajando",
+    "recognisedBadge": "Reconocido",
+    "stopTone": "Detener",
+    "playTone": "▶  Reproducir tono ${hz}",
+    "medsTitle": "Medicamentos recomendados",
+    "medsSubtitle": "Generalmente recomendados por médicos",
+    "disclaimerTitle": "⚠️  ¡Confirma siempre en la farmacia!",
+    "disclaimerBody": "Esta información es solo orientación inicial. Consulta siempre con un farmacéutico o médico antes de tomar cualquier medicamento.",
+    "detailsBtn": "Detalles",
+    "retryBtn": "Reintentar",
+    "notFoundTitle": "Tipo de herida no identificado",
+    "notFoundSubtitle": "Intenta fotografiar más cerca, con mejor iluminación",
+    "errorTitle": "Se produjo un error",
+    "errorSubtitle": "Comprueba tu conexión a internet",
+    "retryBtnFull": "Intentar de nuevo"
   },
   "months": {
     "jan": "Ene",

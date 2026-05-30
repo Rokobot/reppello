@@ -9,10 +9,12 @@ import 'waveform_painter.dart';
 class PlayHzButton extends StatefulWidget {
   final AudioService audioService;
   final int frequencyHz;
+  final WaveformType waveType;
 
   const PlayHzButton({
     required this.audioService,
     required this.frequencyHz,
+    this.waveType = WaveformType.sine,
     super.key,
   });
 
@@ -27,14 +29,28 @@ class _PlayHzButtonState extends State<PlayHzButton> {
   void initState() {
     super.initState();
     widget.audioService.isPlaying.addListener(_onPlayStateChanged);
+    _onPlayStateChanged();
   }
 
   void _onPlayStateChanged() {
     if (mounted) {
       setState(() {
         _isPlaying = widget.audioService.isPlaying.value &&
-            widget.audioService.currentFrequency == widget.frequencyHz;
+            widget.audioService.currentFrequency == widget.frequencyHz &&
+            widget.audioService.currentWaveformType == widget.waveType;
       });
+    }
+  }
+
+  @override
+  void didUpdateWidget(PlayHzButton oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.frequencyHz != widget.frequencyHz ||
+        oldWidget.waveType != widget.waveType ||
+        oldWidget.audioService != widget.audioService) {
+      oldWidget.audioService.isPlaying.removeListener(_onPlayStateChanged);
+      widget.audioService.isPlaying.addListener(_onPlayStateChanged);
+      _onPlayStateChanged();
     }
   }
 
@@ -48,7 +64,7 @@ class _PlayHzButtonState extends State<PlayHzButton> {
     if (_isPlaying) {
       await widget.audioService.stopTone();
     } else {
-      await widget.audioService.playTone(widget.frequencyHz);
+      await widget.audioService.playTone(widget.frequencyHz, waveType: widget.waveType);
     }
   }
 
@@ -58,7 +74,7 @@ class _PlayHzButtonState extends State<PlayHzButton> {
       mainAxisSize: MainAxisSize.min,
       children: [
         if (_isPlaying) ...[
-          AnimatedWaveform(isPlaying: _isPlaying),
+          AnimatedWaveform(isPlaying: _isPlaying, waveType: widget.waveType),
           const SizedBox(height: 12),
         ],
         _Button(

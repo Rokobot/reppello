@@ -7,16 +7,23 @@
     "discover": "Découvrir",
     "search": "Rechercher",
     "map": "Carte",
-    "settings": "Paramètres"
+    "settings": "Paramètres",
+    "previous": "Précédent",
+    "next": "Suivant"
   },
   "discover": {
     "title": "Menaces du jour",
     "swipeHint": "Glissez pour le suivant",
-    "tapHint": "Appuyez pour les détails"
+    "tapHint": "Appuyez pour les détails",
+    "loading": "Chargement...",
+    "locationFallback": "Localisation indisponible"
   },
   "search": {
     "placeholder": "Rechercher des animaux...",
     "noResults": "Aucun animal trouvé",
+    "tryDifferent": "Essayez une autre recherche ou un filtre",
+    "resultOne": "résultat",
+    "resultMany": "résultats",
     "filterAll": "Tous",
     "filterInsects": "Insectes",
     "filterReptiles": "Reptiles",
@@ -44,7 +51,9 @@
     "riskAdults": "Adultes",
     "riskOutdoors": "En plein air",
     "mainContinents": "Continents principaux",
-    "dangerousAgeGroups": "Groupes d'âge vulnérables"
+    "dangerousAgeGroups": "Groupes d'âge vulnérables",
+    "repelTimer": "Minuterie répulsive",
+    "timerStart": "Démarrer"
   },
   "map": {
     "title": "Carte des habitats",
@@ -77,6 +86,43 @@
     "mammal": "Mammifère",
     "canine": "Canidé",
     "feline": "Félidé"
+  },
+  "onboarding": {
+    "skip": "Passer",
+    "next": "Suivant",
+    "start": "Commencer",
+    "page1Title": "Protection Sans Danger",
+    "page1Desc": "Exit aux produits chimiques ! Repoussez les animaux et insectes sans leur nuire — uniquement grâce à des ondes ultrasoniques inoffensives.",
+    "page2Title": "Scanner IA Intelligent",
+    "page2Desc": "Vous ne connaissez pas l'espèce ? Prenez-la en photo, l'IA identifie l'espèce et sélectionne automatiquement la fréquence la plus efficace.",
+    "page3Title": "Protection Continue",
+    "page3Desc": "Réglez le minuteur et lancez l'app en arrière-plan. Pendant que vous dormez ou vous promenez, l'app vous protège silencieusement."
+  },
+  "aiScan": {
+    "title": "Scan IA",
+    "subtitle": "Identifier l'animal à partir d'une photo de blessure",
+    "idleTitle": "Photographier la blessure",
+    "idleDesc": "Pointez l'appareil photo sur une morsure, piqûre ou égratignure.\nRepello IA identifiera quel animal l'a causée.",
+    "chipMedAdvice": "Conseil médicament",
+    "chipFastAnalysis": "Analyse rapide",
+    "cameraBtn": "Prendre avec caméra",
+    "galleryBtn": "Choisir depuis galerie",
+    "scanningTitle": "Analyse de la blessure...",
+    "scanningSubtitle": "Repello IA en cours",
+    "recognisedBadge": "Reconnu",
+    "stopTone": "Arrêter",
+    "playTone": "▶  Jouer ton ${hz}",
+    "medsTitle": "Médicaments recommandés",
+    "medsSubtitle": "Généralement recommandés par les médecins",
+    "disclaimerTitle": "⚠️  Confirmez toujours en pharmacie !",
+    "disclaimerBody": "Ces informations sont uniquement à titre indicatif. Consultez toujours un pharmacien ou un médecin avant de prendre tout médicament.",
+    "detailsBtn": "Détails",
+    "retryBtn": "Réessayer",
+    "notFoundTitle": "Type de blessure non identifié",
+    "notFoundSubtitle": "Essayez de photographier de plus près, dans un meilleur éclairage",
+    "errorTitle": "Une erreur s'est produite",
+    "errorSubtitle": "Vérifiez votre connexion internet",
+    "retryBtnFull": "Réessayer"
   },
   "months": {
     "jan": "Jan",

@@ -4,6 +4,7 @@ import '../data/models/animal_model.dart';
 import 'search_provider.dart';
 import '../core/utils/animal_translations.dart';
 
+
 final animalsProvider = Provider<List<AnimalModel>>((ref) => kAnimals);
 
 final currentCardIndexProvider = StateProvider<int>((ref) => 0);

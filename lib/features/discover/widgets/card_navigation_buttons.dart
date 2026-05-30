@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_card_swiper/flutter_card_swiper.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../../i18n/strings.g.dart';
 
 class CardNavigationButtons extends StatelessWidget {
   final CardSwiperController controller;
@@ -23,7 +24,7 @@ class CardNavigationButtons extends StatelessWidget {
           icon: Icons.arrow_back_rounded,
           onTap: () => controller.undo(),
           enabled: currentIndex > 0,
-          tooltip: 'Previous',
+          tooltip: context.t.nav.previous,
         ),
         const SizedBox(width: 24),
         _IndexIndicator(current: currentIndex, total: totalCount),
@@ -32,7 +33,7 @@ class CardNavigationButtons extends StatelessWidget {
           icon: Icons.arrow_forward_rounded,
           onTap: () => controller.swipe(CardSwiperDirection.right),
           enabled: currentIndex < totalCount - 1,
-          tooltip: 'Next',
+          tooltip: context.t.nav.next,
         ),
       ],
     );

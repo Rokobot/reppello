@@ -7,16 +7,23 @@
     "discover": "اكتشف",
     "search": "بحث",
     "map": "خريطة",
-    "settings": "الإعدادات"
+    "settings": "الإعدادات",
+    "previous": "السابق",
+    "next": "التالي"
   },
   "discover": {
     "title": "مخاطر اليوم",
     "swipeHint": "اسحب للتالي",
-    "tapHint": "انقر للتفاصيل"
+    "tapHint": "انقر للتفاصيل",
+    "loading": "جارٍ التحميل...",
+    "locationFallback": "الموقع غير متاح"
   },
   "search": {
     "placeholder": "ابحث عن حيوان...",
     "noResults": "لم يتم العثور على حيوانات",
+    "tryDifferent": "جرّب بحثاً أو فلتراً مختلفاً",
+    "resultOne": "نتيجة",
+    "resultMany": "نتائج",
     "filterAll": "الكل",
     "filterInsects": "الحشرات",
     "filterReptiles": "الزواحف",
@@ -44,7 +51,9 @@
     "riskAdults": "البالغون",
     "riskOutdoors": "في الهواء الطلق",
     "mainContinents": "القارات الرئيسية",
-    "dangerousAgeGroups": "الفئات العمرية الضعيفة"
+    "dangerousAgeGroups": "الفئات العمرية الضعيفة",
+    "repelTimer": "مؤقت الطرد",
+    "timerStart": "ابدأ"
   },
   "map": {
     "title": "خريطة الموئل",
@@ -77,6 +86,43 @@
     "mammal": "ثديي",
     "canine": "كلب",
     "feline": "قط"
+  },
+  "onboarding": {
+    "skip": "تخطي",
+    "next": "التالي",
+    "start": "ابدأ",
+    "page1Title": "حماية بلا ضرر",
+    "page1Desc": "ابتعد عن المواد الكيميائية! اطرد الحيوانات والحشرات دون إيذائها — بموجات فوق صوتية آمنة فقط.",
+    "page2Title": "ماسح ذكاء اصطناعي ذكي",
+    "page2Desc": "لا تعرف نوع الحيوان؟ التقط صورته بالكاميرا، يحدد الذكاء الاصطناعي النوع ويختار تلقائياً التردد الأكثر فعالية.",
+    "page3Title": "حماية مستمرة",
+    "page3Desc": "اضبط المؤقت وشغّل التطبيق في الخلفية. بينما تنام أو تتنزه، يستمر التطبيق في حمايتك بصمت."
+  },
+  "aiScan": {
+    "title": "مسح الذكاء الاصطناعي",
+    "subtitle": "تعرّف على الحيوان من صورة الجرح",
+    "idleTitle": "التقط صورة الجرح",
+    "idleDesc": "وجّه الكاميرا نحو لدغة أو وخز أو خدش.\nسيحدد Repello AI أي حيوان تسبب فيه.",
+    "chipMedAdvice": "نصيحة دوائية",
+    "chipFastAnalysis": "تحليل سريع",
+    "cameraBtn": "التقاط بالكاميرا",
+    "galleryBtn": "الاختيار من المعرض",
+    "scanningTitle": "جارٍ تحليل الجرح...",
+    "scanningSubtitle": "Repello AI يعمل",
+    "recognisedBadge": "تم التعرف",
+    "stopTone": "إيقاف",
+    "playTone": "▶  تشغيل نبرة ${hz}",
+    "medsTitle": "الأدوية الموصى بها",
+    "medsSubtitle": "يوصي بها الأطباء عادةً",
+    "disclaimerTitle": "⚠️  تأكّد دائماً في الصيدلية!",
+    "disclaimerBody": "هذه المعلومات للتوجيه الأولي فقط. استشر دائماً صيدلانياً أو طبيباً قبل تناول أي دواء.",
+    "detailsBtn": "تفاصيل",
+    "retryBtn": "إعادة",
+    "notFoundTitle": "لم يتم تحديد نوع الجرح",
+    "notFoundSubtitle": "حاول التصوير عن قُرب في إضاءة أفضل",
+    "errorTitle": "حدث خطأ",
+    "errorSubtitle": "تحقق من اتصالك بالإنترنت",
+    "retryBtnFull": "حاول مجدداً"
   },
   "months": {
     "jan": "يناير",

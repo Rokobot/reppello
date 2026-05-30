@@ -152,6 +152,7 @@ class _FlashLightButtonState extends State<FlashLightButton>
     return ScaleTransition(
       scale: _isFlashing ? _pulse : const AlwaysStoppedAnimation(1.0),
       child: SizedBox(
+        width: double.infinity,
         height: 56,
         child: FilledButton.icon(
           onPressed: _toggle,

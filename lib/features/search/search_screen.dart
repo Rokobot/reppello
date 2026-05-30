@@ -148,7 +148,7 @@ class _EmptyState extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            'Try a different search or filter',
+            context.t.search.tryDifferent,
             style: GoogleFonts.inter(fontSize: 14, color: AppColors.textMuted),
           ),
         ],

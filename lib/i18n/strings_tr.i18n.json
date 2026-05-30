@@ -7,16 +7,23 @@
     "discover": "Keşfet",
     "search": "Ara",
     "map": "Harita",
-    "settings": "Ayarlar"
+    "settings": "Ayarlar",
+    "previous": "Önceki",
+    "next": "Sonraki"
   },
   "discover": {
     "title": "Bugünün tehlikeleri",
     "swipeHint": "Sonraki için kaydırın",
-    "tapHint": "Detaylar için dokunun"
+    "tapHint": "Detaylar için dokunun",
+    "loading": "Yükleniyor...",
+    "locationFallback": "Konum mevcut değil"
   },
   "search": {
     "placeholder": "Hayvan ara...",
     "noResults": "Hayvan bulunamadı",
+    "tryDifferent": "Farklı bir arama veya filtre deneyin",
+    "resultOne": "sonuç",
+    "resultMany": "sonuç",
     "filterAll": "Tümü",
     "filterInsects": "Böcekler",
     "filterReptiles": "Sürüngenler",
@@ -44,7 +51,9 @@
     "riskAdults": "Yetişkinler",
     "riskOutdoors": "Açık Havada Olanlar",
     "mainContinents": "Ana Kıtalar",
-    "dangerousAgeGroups": "Risk Altındaki Yaş Grupları"
+    "dangerousAgeGroups": "Risk Altındaki Yaş Grupları",
+    "repelTimer": "Uzaklaştırma Zamanlayıcı",
+    "timerStart": "Başlat"
   },
   "map": {
     "title": "Yaşam Alanı Haritası",
@@ -77,6 +86,43 @@
     "mammal": "Memeli",
     "canine": "Köpek",
     "feline": "Kedi"
+  },
+  "onboarding": {
+    "skip": "Geç",
+    "next": "Sonraki",
+    "start": "Başla",
+    "page1Title": "Zararsız Koruma",
+    "page1Desc": "Kimyasallardan uzak durun! Hayvanları ve böcekleri zarar vermeden, yalnızca güvenli ultrasonik ses dalgalarıyla uzaklaştırın.",
+    "page2Title": "Akıllı AI Tarayıcı",
+    "page2Desc": "Hayvanın türünü bilmiyor musunuz? Kamerayla fotoğrafını çekin, yapay zeka türünü belirlesin ve en etkili frekansı otomatik seçsin.",
+    "page3Title": "Kesintisiz Koruma",
+    "page3Desc": "Zamanlayıcıyı ayarlayın ve uygulamayı arka planda çalıştırın. Siz uyurken veya gezinirken uygulama sessizce sizi korumaya devam etsin."
+  },
+  "aiScan": {
+    "title": "AI Tarama",
+    "subtitle": "Yara fotoğrafından hayvanı tespit et",
+    "idleTitle": "Yaranın fotoğrafını çek",
+    "idleDesc": "Isırık, sokma veya çizik izini kameraya tut.\nRepello AI hangi hayvanın neden olduğunu belirler.",
+    "chipMedAdvice": "İlaç tavsiyesi",
+    "chipFastAnalysis": "Hızlı analiz",
+    "cameraBtn": "Kamerayla çek",
+    "galleryBtn": "Galeriden seç",
+    "scanningTitle": "Yara analiz ediliyor...",
+    "scanningSubtitle": "Repello AI çalışıyor",
+    "recognisedBadge": "Tanındı",
+    "stopTone": "Durdur",
+    "playTone": "▶  ${hz} Tonunu Çal",
+    "medsTitle": "Önerilen ilaçlar",
+    "medsSubtitle": "Doktorlar tarafından genellikle önerilir",
+    "disclaimerTitle": "⚠️  Mutlaka eczanede doğrulayın!",
+    "disclaimerBody": "Bu bilgi yalnızca ilk yönlendirme içindir. Herhangi bir ilaç almadan önce mutlaka eczacı veya doktora danışın.",
+    "detailsBtn": "Detaylar",
+    "retryBtn": "Tekrar",
+    "notFoundTitle": "Yara türü tespit edilemedi",
+    "notFoundSubtitle": "Yarayı daha yakın ve aydınlık ortamda çekin",
+    "errorTitle": "Bir hata oluştu",
+    "errorSubtitle": "İnternet bağlantınızı kontrol edin",
+    "retryBtnFull": "Tekrar dene"
   },
   "months": {
     "jan": "Oca",

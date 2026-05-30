@@ -7,16 +7,23 @@
     "discover": "Kəşfet",
     "search": "Axtar",
     "map": "Xəritə",
-    "settings": "Ayarlar"
+    "settings": "Ayarlar",
+    "previous": "Əvvəlki",
+    "next": "Növbəti"
   },
   "discover": {
     "title": "Bu günün təhlükələri",
     "swipeHint": "Növbəti üçün sürüşdürün",
-    "tapHint": "Ətraflı məlumat üçün toxunun"
+    "tapHint": "Ətraflı məlumat üçün toxunun",
+    "loading": "Yüklənir...",
+    "locationFallback": "Yer mövcud deyil"
   },
   "search": {
     "placeholder": "Heyvan axtar...",
     "noResults": "Heç bir heyvan tapılmadı",
+    "tryDifferent": "Başqa axtarış və ya filtr sınayın",
+    "resultOne": "nəticə",
+    "resultMany": "nəticə",
     "filterAll": "Hamısı",
     "filterInsects": "Həşəratlar",
     "filterReptiles": "Sürünənlər",
@@ -44,7 +51,9 @@
     "riskAdults": "Böyüklər",
     "riskOutdoors": "Açıq hava",
     "mainContinents": "Əsas Qitələr",
-    "dangerousAgeGroups": "Həssas Yaş Qrupları"
+    "dangerousAgeGroups": "Həssas Yaş Qrupları",
+    "repelTimer": "Qovma Taymeri",
+    "timerStart": "Başlat"
   },
   "map": {
     "title": "Yaşayış xəritəsi",
@@ -77,6 +86,43 @@
     "mammal": "Məməli",
     "canine": "İt cinsi",
     "feline": "Pişik cinsi"
+  },
+  "onboarding": {
+    "skip": "Ötür",
+    "next": "Növbəti",
+    "start": "Başla",
+    "page1Title": "Zərərsiz Qorunma",
+    "page1Desc": "Kimyəvi maddələrdən uzaq durun! Heyvanları və həşəratları onlara zərər vermədən, yalnız zərərsiz ultrasonik səs dalğaları ilə uzaqlaşdırın.",
+    "page2Title": "Ağıllı AI Skaner",
+    "page2Desc": "Heyvanın növünü bilmirsiniz? Kamera ilə şəklini çəkin, süni intellekt növünü təyin etsin və ona uyğun ən təsirli tezliyi avtomatik seçsin.",
+    "page3Title": "Fasiləsiz Qoruma",
+    "page3Desc": "Taymeri qurun və tətbiqi arxa fonda işlədin. Siz yatarkən və ya gəzintidə olarkən tətbiq fonda səssizcə sizi qorumağa davam etsin."
+  },
+  "aiScan": {
+    "title": "AI Skan",
+    "subtitle": "Yara şəklinə əsasən heyvanı müəyyən et",
+    "idleTitle": "Yaranın şəklini çəkin",
+    "idleDesc": "Isırma, sancma və ya cızıq izini kameraya tutun.\nRepello AI hansı heyvanın vurduğunu müəyyən edər.",
+    "chipMedAdvice": "Dərman tövsiyəsi",
+    "chipFastAnalysis": "Sürətli analiz",
+    "cameraBtn": "Kamera ilə çək",
+    "galleryBtn": "Qalereyadan seç",
+    "scanningTitle": "Yara analiz edilir...",
+    "scanningSubtitle": "Repello AI işləyir",
+    "recognisedBadge": "Tanındı",
+    "stopTone": "Dayandır",
+    "playTone": "▶  ${hz} Tonunu Çal",
+    "medsTitle": "Tövsiyə olunan dərmanlar",
+    "medsSubtitle": "Həkimlər tərəfindən ümumiyyətlə tövsiyə edilir",
+    "disclaimerTitle": "⚠️  Mütləq şəkildə əczanədə dəqiqləşdirin!",
+    "disclaimerBody": "Bu məlumat yalnız ilkin istiqamət üçündür. Dərmanları qəbul etməzdən əvvəl mütləq əczaçı və ya həkimlə məsləhətləşin.",
+    "detailsBtn": "Ətraflı",
+    "retryBtn": "Yenidən",
+    "notFoundTitle": "Yara növü təyin edilmədi",
+    "notFoundSubtitle": "Yaranı daha yaxın, işıqlı mühitdə çəkin",
+    "errorTitle": "Xəta baş verdi",
+    "errorSubtitle": "İnternet bağlantınızı yoxlayın",
+    "retryBtnFull": "Yenidən cəhd et"
   },
   "months": {
     "jan": "Yan",

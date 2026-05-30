@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "974783809119",
+    "project_id": "repello-57d57",
+    "storage_bucket": "repello-57d57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974783809119:android:28b276f29cf1b716497dea",
+        "android_client_info": {
+          "package_name": "com.mobile.repello"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCODL42fnMJ-QVOFIJvd4Cmxgm_adlHD3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

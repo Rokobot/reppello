@@ -1,11 +1,138 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../core/theme/app_colors.dart';
 import '../../i18n/strings.g.dart';
+import '../../providers/ad_provider.dart';
 
-class SettingsScreen extends StatelessWidget {
+class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
+
+  @override
+  ConsumerState<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends ConsumerState<SettingsScreen> {
+  BannerAd? _bannerAd;
+  bool _isBannerAdReady = false;
+  bool _isBannerLoading = false;
+
+  InterstitialAd? _interstitialAd;
+  bool _isInterstitialLoading = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadInterstitialAd();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _loadAdaptiveBanner();
+  }
+
+  Future<void> _loadAdaptiveBanner() async {
+    if (_isBannerLoading || _isBannerAdReady) return;
+    _isBannerLoading = true;
+
+    final size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(
+      MediaQuery.sizeOf(context).width.truncate(),
+    );
+
+    if (size == null) {
+      _isBannerLoading = false;
+      return;
+    }
+
+    _bannerAd = ref.read(adServiceProvider).loadBannerAd(
+      adSize: size,
+      onAdLoaded: () {
+        if (mounted) {
+          setState(() {
+            _isBannerAdReady = true;
+            _isBannerLoading = false;
+          });
+        }
+      },
+      onAdFailedToLoad: (error) {
+        debugPrint('Settings banner ad failed to load: $error');
+        if (mounted) {
+          setState(() {
+            _isBannerLoading = false;
+          });
+        }
+      },
+    );
+  }
+
+  void _loadInterstitialAd() {
+    if (_isInterstitialLoading || _interstitialAd != null) return;
+    _isInterstitialLoading = true;
+
+    ref.read(adServiceProvider).loadInterstitialAd(
+      onAdLoaded: (ad) {
+        if (!mounted) {
+          ad.dispose();
+          return;
+        }
+        setState(() {
+          _interstitialAd = ad;
+          _isInterstitialLoading = false;
+        });
+      },
+      onAdFailedToLoad: (error) {
+        debugPrint('Settings interstitial ad failed to load: $error');
+        if (mounted) {
+          setState(() {
+            _isInterstitialLoading = false;
+          });
+        }
+      },
+    );
+  }
+
+  void _showLanguageAdAndPicker() {
+    if (_interstitialAd != null) {
+      final ad = _interstitialAd!;
+      ad.fullScreenContentCallback = FullScreenContentCallback(
+        onAdDismissedFullScreenContent: (ad) {
+          ad.dispose();
+          _interstitialAd = null;
+          _loadInterstitialAd();
+          _showLanguagePicker();
+        },
+        onAdFailedToShowFullScreenContent: (ad, error) {
+          ad.dispose();
+          _interstitialAd = null;
+          _loadInterstitialAd();
+          _showLanguagePicker();
+        },
+      );
+      ad.show();
+    } else {
+      _showLanguagePicker();
+      _loadInterstitialAd();
+    }
+  }
+
+  void _showLanguagePicker() {
+    showModalBottomSheet(
+      context: context,
+      backgroundColor: Colors.transparent,
+      isScrollControlled: true,
+      builder: (context) => const _LanguagePickerSheet(),
+    );
+  }
+
+  @override
+  void dispose() {
+    _bannerAd?.dispose();
+    _interstitialAd?.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -28,13 +155,24 @@ class SettingsScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 32),
+              if (_isBannerAdReady && _bannerAd != null) ...[
+                Container(
+                  alignment: Alignment.center,
+                  width: _bannerAd!.size.width.toDouble(),
+                  height: _bannerAd!.size.height.toDouble(),
+                  child: AdWidget(ad: _bannerAd!),
+                ),
+                const SizedBox(height: 16),
+              ],
               _AppInfoCard(),
               const SizedBox(height: 16),
               _ThemeSection(),
               const SizedBox(height: 16),
               _AudioSection(),
               const SizedBox(height: 16),
-              _LanguageSection(),
+              _LanguageSection(
+                onTap: _showLanguageAdAndPicker,
+              ),
               const SizedBox(height: 32),
               _Footer(),
               const SizedBox(height: 20),
@@ -161,6 +299,10 @@ class _AudioSection extends StatelessWidget {
 }
 
 class _LanguageSection extends StatelessWidget {
+  final VoidCallback onTap;
+
+  const _LanguageSection({required this.onTap});
+
   @override
   Widget build(BuildContext context) {
     final tr = context.t;
@@ -194,18 +336,9 @@ class _LanguageSection extends StatelessWidget {
                   color: AppColors.textMuted, size: 18),
             ],
           ),
-          onTap: () => _showLanguagePicker(context),
+          onTap: onTap,
         ),
       ],
-    );
-  }
-
-  void _showLanguagePicker(BuildContext context) {
-    showModalBottomSheet(
-      context: context,
-      backgroundColor: Colors.transparent,
-      isScrollControlled: true,
-      builder: (context) => const _LanguagePickerSheet(),
     );
   }
 }
@@ -285,11 +418,11 @@ class _LanguagePickerSheet extends StatelessWidget {
                           color: AppColors.accentPrimary, size: 22)
                       : null,
                   onTap: () async {
+                    Navigator.of(context).pop();
                     LocaleSettings.setLocale(locale);
                     final prefs = await SharedPreferences.getInstance();
                     await prefs.setString(
                         'selected_locale', locale.languageCode);
-                    if (context.mounted) Navigator.of(context).pop();
                   },
                 );
               },

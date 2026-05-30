@@ -70,5 +70,13 @@
 	<string>Repello shows animal habitats near your current location.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 	<string>Repello uses your location to show nearby animal habitats.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Repello uses the camera to identify insects and animals so it can play the correct repelling tone.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Repello accesses your photos to identify insects and animals for repelling.</string>
+	<key>NSUserNotificationUsageDescription</key>
+	<string>Repello sends a notification when the repel timer finishes so you know the session has ended.</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-8411653185702789~8958982259</string>
 </dict>
 </plist>

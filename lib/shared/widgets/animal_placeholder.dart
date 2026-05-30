@@ -28,6 +28,8 @@ class AnimalPlaceholder extends StatelessWidget {
     'deer': 'assets/animals/deer_image.png',
     'rat': 'assets/animals/rat_image.png',
     'crow': 'assets/animals/crow_image.png',
+    'grass-snake': 'assets/animals/grass_snake.png',
+    'mole': 'assets/animals/mole_image.png',
   };
 
   const AnimalPlaceholder({
@@ -48,25 +50,31 @@ class AnimalPlaceholder extends StatelessWidget {
         child: SizedBox(
           width: dim,
           height: dim,
-          child: ClipRect(
-            child: Center(
-              child: Transform.scale(
-                scale: 1.6,
-                child: imagePath != null
-                    ? Image.asset(
-                        imagePath,
-                        width: dim,
-                        height: dim,
-                        fit: BoxFit.contain,
-                      )
-                    : Text(
-                        emoji,
-                        style: TextStyle(fontSize: size * 0.65),
-                        textAlign: TextAlign.center,
-                      ),
-              ),
-            ),
-          ),
+          child: imagePath != null
+              ? ShaderMask(
+                  shaderCallback: (rect) {
+                    return const RadialGradient(
+                      center: Alignment.center,
+                      radius: 0.65,
+                      colors: [Colors.black, Colors.transparent],
+                      stops: [0.8, 1.0],
+                    ).createShader(rect);
+                  },
+                  blendMode: BlendMode.dstIn,
+                  child: Image.asset(
+                    imagePath,
+                    width: dim,
+                    height: dim,
+                    fit: BoxFit.contain,
+                  ),
+                )
+              : Center(
+                  child: Text(
+                    emoji,
+                    style: TextStyle(fontSize: size * 0.65),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
         ),
       );
     });

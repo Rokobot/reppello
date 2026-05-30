@@ -7,16 +7,23 @@
     "discover": "发现",
     "search": "搜索",
     "map": "地图",
-    "settings": "设置"
+    "settings": "设置",
+    "previous": "上一个",
+    "next": "下一个"
   },
   "discover": {
     "title": "今日威胁",
     "swipeHint": "滑动查看下一个",
-    "tapHint": "点击查看详情"
+    "tapHint": "点击查看详情",
+    "loading": "加载中...",
+    "locationFallback": "位置不可用"
   },
   "search": {
     "placeholder": "搜索动物...",
     "noResults": "未找到动物",
+    "tryDifferent": "尝试不同的搜索或过滤",
+    "resultOne": "个结果",
+    "resultMany": "个结果",
     "filterAll": "全部",
     "filterInsects": "昆虫",
     "filterReptiles": "爬行动物",
@@ -44,7 +51,9 @@
     "riskAdults": "成年人",
     "riskOutdoors": "户外活动者",
     "mainContinents": "主要分布大洲",
-    "dangerousAgeGroups": "易受害年龄段"
+    "dangerousAgeGroups": "易受害年龄段",
+    "repelTimer": "驱赶计时器",
+    "timerStart": "开始"
   },
   "map": {
     "title": "栖息地地图",
@@ -77,6 +86,43 @@
     "mammal": "哺乳动物",
     "canine": "犬类",
     "feline": "猫类"
+  },
+  "onboarding": {
+    "skip": "跳过",
+    "next": "下一步",
+    "start": "开始使用",
+    "page1Title": "无害防护",
+    "page1Desc": "远离化学品！仅使用安全的超声波，无害地驱赶动物和昆虫。",
+    "page2Title": "智能 AI 扫描仪",
+    "page2Desc": "不知道动物种类？用相机拍照，人工智能识别种类并自动选择最有效的频率。",
+    "page3Title": "持续防护",
+    "page3Desc": "设置计时器并在后台运行应用。当您睡觉或散步时，应用会悄悄持续保护您。"
+  },
+  "aiScan": {
+    "title": "AI 扫描",
+    "subtitle": "通过伤口照片识别动物",
+    "idleTitle": "拍摄伤口照片",
+    "idleDesc": "将相机对准咬伤、刺伤或抓伤处。\nRepello AI 将识别是哪种动物造成的。",
+    "chipMedAdvice": "用药建议",
+    "chipFastAnalysis": "快速分析",
+    "cameraBtn": "用相机拍摄",
+    "galleryBtn": "从相册选择",
+    "scanningTitle": "正在分析伤口...",
+    "scanningSubtitle": "Repello AI 运行中",
+    "recognisedBadge": "已识别",
+    "stopTone": "停止",
+    "playTone": "▶  播放 ${hz} 音调",
+    "medsTitle": "推荐药物",
+    "medsSubtitle": "通常由医生推荐",
+    "disclaimerTitle": "⚠️  务必在药房确认！",
+    "disclaimerBody": "此信息仅供初步参考。服用任何药物前，请务必咨询药剂师或医生。",
+    "detailsBtn": "详情",
+    "retryBtn": "重试",
+    "notFoundTitle": "未能识别伤口类型",
+    "notFoundSubtitle": "请在更近距离、更好光线下拍摄",
+    "errorTitle": "发生错误",
+    "errorSubtitle": "请检查您的网络连接",
+    "retryBtnFull": "再次尝试"
   },
   "months": {
     "jan": "1月",

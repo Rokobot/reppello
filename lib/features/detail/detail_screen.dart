@@ -1,103 +1,253 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/models/animal_model.dart';
+import '../../providers/ad_provider.dart';
 import '../../i18n/strings.g.dart';
 import '../../providers/animals_provider.dart';
 import '../../providers/audio_provider.dart';
+import '../../services/audio_service.dart';
 import '../../shared/widgets/animal_placeholder.dart';
 import '../../shared/widgets/category_chip.dart';
 import '../../shared/widgets/danger_badge.dart';
 import 'widgets/flash_light_button.dart';
+import 'widgets/frequency_slider.dart';
 import 'widgets/hz_frequency_bar.dart';
 import 'widgets/play_hz_button.dart';
+import 'widgets/repel_timer_sheet.dart';
 import 'widgets/season_grid.dart';
+import 'widgets/waveform_selector.dart';
 import '../../core/utils/local_translations.dart';
 import '../../core/utils/animal_translations.dart';
 
 
-class DetailScreen extends ConsumerWidget {
+class DetailScreen extends ConsumerStatefulWidget {
   final String animalId;
 
   const DetailScreen({required this.animalId, super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<DetailScreen> createState() => _DetailScreenState();
+}
+
+class _DetailScreenState extends ConsumerState<DetailScreen> {
+  InterstitialAd? _interstitialAd;
+  bool _isInterstitialLoading = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final animals = ref.read(animalsProvider);
+      final animal = animals.firstWhere(
+        (a) => a.id == widget.animalId,
+        orElse: () => animals.first,
+      );
+      final isAdAnimal = animal.id == 'domestic-cat' ||
+          animal.id == 'ant' ||
+          animal.id == 'grass-snake' ||
+          animal.id == 'domestic-dog';
+      if (isAdAnimal) {
+        _loadInterstitialAd();
+      }
+    });
+  }
+
+  void _loadInterstitialAd() {
+    if (_isInterstitialLoading || _interstitialAd != null) return;
+    _isInterstitialLoading = true;
+
+    ref.read(adServiceProvider).loadInterstitialAd(
+      onAdLoaded: (ad) {
+        if (mounted) {
+          setState(() {
+            _interstitialAd = ad;
+            _isInterstitialLoading = false;
+          });
+        }
+      },
+      onAdFailedToLoad: (error) {
+        debugPrint('Detail Screen Interstitial Ad failed to load: $error');
+        if (mounted) {
+          setState(() {
+            _isInterstitialLoading = false;
+          });
+        }
+      },
+    );
+  }
+
+  void _showAdAndOpenBottomSheet(VoidCallback onDone) {
+    if (_interstitialAd != null) {
+      final ad = _interstitialAd!;
+      ad.fullScreenContentCallback = FullScreenContentCallback(
+        onAdDismissedFullScreenContent: (ad) {
+          ad.dispose();
+          if (mounted) {
+            setState(() {
+              _interstitialAd = null;
+              _loadInterstitialAd();
+            });
+            onDone();
+          }
+        },
+        onAdFailedToShowFullScreenContent: (ad, error) {
+          ad.dispose();
+          if (mounted) {
+            setState(() {
+              _interstitialAd = null;
+              _loadInterstitialAd();
+            });
+            onDone();
+          }
+        },
+      );
+      ad.show();
+    } else {
+      onDone();
+      _loadInterstitialAd();
+    }
+  }
+
+  @override
+  void dispose() {
+    ref.read(audioServiceProvider).stopTone(); // Stop audio playback when leaving detail page
+    _interstitialAd?.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final animals = ref.watch(animalsProvider);
     final animal = animals.firstWhere(
-      (a) => a.id == animalId,
+      (a) => a.id == widget.animalId,
       orElse: () => animals.first,
     );
     final audioService = ref.read(audioServiceProvider);
 
+    final isAdAnimal = animal.id == 'domestic-cat' ||
+        animal.id == 'ant' ||
+        animal.id == 'grass-snake' ||
+        animal.id == 'domestic-dog';
+
+    final buttonText = isAdAnimal
+        ? 'Unlock etmək üçün reklam izləməlisiniz'
+        : context.t.detail.timerStart;
+
     return Scaffold(
       backgroundColor: AppColors.backgroundPrimary,
-      body: Stack(
-        children: [
-          CustomScrollView(
-            slivers: [
-              _HeroSliverAppBar(animal: animal),
-              SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 200),
-                sliver: SliverList(
-                  delegate: SliverChildListDelegate([
-                    _AnimalHeader(animal: animal),
-                    const SizedBox(height: 32),
-                    _SectionTitle(title: context.t.detail.frequencies),
-                    const SizedBox(height: 16),
-                    FrequencyBarsSection(frequencies: animal.frequencies),
-                    const SizedBox(height: 32),
-                    _SectionTitle(title: context.t.detail.about),
-                    const SizedBox(height: 12),
-                    _AboutSection(animal: animal),
-                    const SizedBox(height: 32),
-                    _QuickStatsGrid(animal: animal),
-                    const SizedBox(height: 32),
-                    _SectionTitle(title: context.t.detail.activeSeason),
-                    const SizedBox(height: 12),
-                    SeasonGrid(activeMonths: animal.activeMonths),
-                    if (animal.topCountries.isNotEmpty) ...[
-                      const SizedBox(height: 32),
-                      _SectionTitle(title: context.t.detail.topCountries),
-                      const SizedBox(height: 12),
-                      _TopCountriesSection(animal: animal),
-                    ],
-                    if (animal.riskByGroup.isNotEmpty) ...[
-                      const SizedBox(height: 32),
-                      _SectionTitle(title: context.t.detail.riskGroups),
-                      const SizedBox(height: 12),
-                      _RiskAnalysisSection(animal: animal),
-                    ],
-                    if (animal.funFact.isNotEmpty) ...[
-                      const SizedBox(height: 32),
-                      _FunFactCard(funFact: AnimalTranslations.translateFunFact(animal)),
-                    ],
-                  ]),
-                ),
-              ),
-            ],
-          ),
-          // Bottom action bar — Hz button + Flash button
-          Positioned(
-            left: 0,
-            right: 0,
-            bottom: 0,
-            child: _BottomActionBar(
-              audioService: audioService,
-              animal: animal,
+      body: CustomScrollView(
+        slivers: [
+          _HeroSliverAppBar(animal: animal),
+          SliverPadding(
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 100),
+            sliver: SliverList(
+              delegate: SliverChildListDelegate([
+                _AnimalHeader(animal: animal),
+                const SizedBox(height: 32),
+                _SectionTitle(title: context.t.detail.frequencies),
+                const SizedBox(height: 16),
+                FrequencyBarsSection(frequencies: animal.frequencies),
+                const SizedBox(height: 32),
+                _SectionTitle(title: context.t.detail.about),
+                const SizedBox(height: 12),
+                _AboutSection(animal: animal),
+                const SizedBox(height: 32),
+                _QuickStatsGrid(animal: animal),
+                const SizedBox(height: 32),
+                _SectionTitle(title: context.t.detail.activeSeason),
+                const SizedBox(height: 12),
+                SeasonGrid(activeMonths: animal.activeMonths),
+                if (animal.topCountries.isNotEmpty) ...[
+                  const SizedBox(height: 32),
+                  _SectionTitle(title: context.t.detail.topCountries),
+                  const SizedBox(height: 12),
+                  _TopCountriesSection(animal: animal),
+                ],
+                if (animal.riskByGroup.isNotEmpty) ...[
+                  const SizedBox(height: 32),
+                  _SectionTitle(title: context.t.detail.riskGroups),
+                  const SizedBox(height: 12),
+                  _RiskAnalysisSection(animal: animal),
+                ],
+                if (animal.funFact.isNotEmpty) ...[
+                  const SizedBox(height: 32),
+                  _FunFactCard(funFact: AnimalTranslations.translateFunFact(animal)),
+                ],
+              ]),
             ),
           ),
         ],
       ),
+      floatingActionButton: Container(
+        height: 56,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(28),
+          boxShadow: [
+            BoxShadow(
+              color: AppColors.accentPrimary.withValues(alpha: 0.4),
+              blurRadius: 16,
+              spreadRadius: 0,
+              offset: const Offset(0, 4),
+            ),
+          ],
+        ),
+        child: FloatingActionButton.extended(
+          onPressed: () {
+            if (isAdAnimal) {
+              _showAdAndOpenBottomSheet(() {
+                showModalBottomSheet(
+                  context: context,
+                  backgroundColor: Colors.transparent,
+                  isScrollControlled: true,
+                  builder: (_) => _BottomActionBar(
+                    audioService: audioService,
+                    animal: animal,
+                  ),
+                );
+              });
+            } else {
+              showModalBottomSheet(
+                context: context,
+                backgroundColor: Colors.transparent,
+                isScrollControlled: true,
+                builder: (_) => _BottomActionBar(
+                  audioService: audioService,
+                  animal: animal,
+                ),
+              );
+            }
+          },
+          backgroundColor: AppColors.accentPrimary,
+          foregroundColor: Colors.white,
+          elevation: 0,
+          highlightElevation: 0,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(28),
+          ),
+          icon: const Icon(Icons.play_arrow_rounded, size: 24),
+          label: Text(
+            buttonText,
+            style: GoogleFonts.inter(
+              fontSize: isAdAnimal ? 12 : 16,
+              fontWeight: FontWeight.w700,
+              letterSpacing: 0.5,
+            ),
+          ),
+        ),
+      ),
+      floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
     );
   }
 }
 
 // ── Bottom action bar ─────────────────────────────────────────────────────────
 
-class _BottomActionBar extends StatelessWidget {
-  final dynamic audioService;
+class _BottomActionBar extends ConsumerStatefulWidget {
+  final AudioService audioService;
   final AnimalModel animal;
 
   const _BottomActionBar({
@@ -106,29 +256,197 @@ class _BottomActionBar extends StatelessWidget {
   });
 
   @override
+  ConsumerState<_BottomActionBar> createState() => _BottomActionBarState();
+}
+
+class _BottomActionBarState extends ConsumerState<_BottomActionBar> {
+  Timer? _audioUpdateTimer;
+  BannerAd? _bannerAd;
+  bool _isBannerAdReady = false;
+  bool _isBannerLoading = false;
+
+  @override
+  void initState() {
+    super.initState();
+    // Initialize the generator to this animal's primary frequency on entry
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      ref.read(frequencyGeneratorProvider.notifier).setFrequency(widget.animal.primaryFrequency);
+      ref.read(frequencyGeneratorProvider.notifier).setWaveform(WaveformType.sine);
+    });
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _loadAdaptiveBanner();
+  }
+
+  Future<void> _loadAdaptiveBanner() async {
+    if (_isBannerLoading || _isBannerAdReady) return;
+    _isBannerLoading = true;
+
+    final size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(
+      MediaQuery.sizeOf(context).width.truncate(),
+    );
+
+    if (size == null) {
+      _isBannerLoading = false;
+      return;
+    }
+
+    _bannerAd = ref.read(adServiceProvider).loadBannerAd(
+      adSize: size,
+      onAdLoaded: () {
+        if (mounted) {
+          setState(() {
+            _isBannerAdReady = true;
+            _isBannerLoading = false;
+          });
+        }
+      },
+      onAdFailedToLoad: (error) {
+        debugPrint('Details sheet banner ad failed to load: $error');
+        if (mounted) {
+          setState(() {
+            _isBannerLoading = false;
+          });
+        }
+      },
+    );
+  }
+
+  @override
+  void dispose() {
+    _audioUpdateTimer?.cancel();
+    _bannerAd?.dispose();
+    super.dispose();
+  }
+
+  void _onFrequencyChanged(int hz) {
+    ref.read(frequencyGeneratorProvider.notifier).setFrequency(hz);
+    
+    // Live update played audio if currently playing
+    if (widget.audioService.isPlaying.value) {
+      _audioUpdateTimer?.cancel();
+      _audioUpdateTimer = Timer(const Duration(milliseconds: 150), () {
+        final generatorState = ref.read(frequencyGeneratorProvider);
+        widget.audioService.playTone(
+          generatorState.frequency,
+          waveType: generatorState.waveform,
+        );
+      });
+    }
+  }
+
+  void _onWaveformChanged(WaveformType waveType) {
+    ref.read(frequencyGeneratorProvider.notifier).setWaveform(waveType);
+    
+    // Change active play type immediately if currently playing
+    if (widget.audioService.isPlaying.value) {
+      final generatorState = ref.read(frequencyGeneratorProvider);
+      widget.audioService.playTone(
+        generatorState.frequency,
+        waveType: waveType,
+      );
+    }
+  }
+
+  void _openTimer() {
+    showModalBottomSheet(
+      context: context,
+      backgroundColor: Colors.transparent,
+      isScrollControlled: true,
+      builder: (_) => const RepelTimerSheet(),
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final generatorState = ref.watch(frequencyGeneratorProvider);
+    
     return Container(
       decoration: const BoxDecoration(
         color: AppColors.backgroundSurface,
-        border: Border(top: BorderSide(color: AppColors.borderSubtle)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+        border: Border(
+          top: BorderSide(color: AppColors.borderSubtle),
+          left: BorderSide(color: AppColors.borderSubtle),
+          right: BorderSide(color: AppColors.borderSubtle),
+        ),
       ),
-      padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
+      padding: const EdgeInsets.fromLTRB(20, 10, 20, 20),
       child: SafeArea(
         top: false,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            // Hz frequency button (full width)
+            // Drag handle
+            Container(
+              width: 36,
+              height: 4,
+              margin: const EdgeInsets.only(bottom: 16),
+              decoration: BoxDecoration(
+                color: AppColors.textMuted,
+                borderRadius: BorderRadius.circular(2),
+              ),
+            ),
+            // Banner Ad
+            if (_isBannerAdReady && _bannerAd != null) ...[
+              Container(
+                alignment: Alignment.center,
+                width: _bannerAd!.size.width.toDouble(),
+                height: _bannerAd!.size.height.toDouble(),
+                child: AdWidget(ad: _bannerAd!),
+              ),
+              const SizedBox(height: 14),
+            ],
+            // Waveform Selector
+            WaveformSelector(
+              selectedType: generatorState.waveform,
+              onSelected: _onWaveformChanged,
+            ),
+            const SizedBox(height: 14),
+            // Horizontal Hz slider (full width, 1Hz–20kHz free range)
+            HzSlider(
+              hz: generatorState.frequency,
+              onChanged: _onFrequencyChanged,
+            ),
+            const SizedBox(height: 14),
+            // Play Button
             PlayHzButton(
-              audioService: audioService,
-              frequencyHz: animal.primaryFrequency,
+              audioService: widget.audioService,
+              frequencyHz: generatorState.frequency,
+              waveType: generatorState.waveform,
             ),
             const SizedBox(height: 10),
-            // Flash distract button (full width)
+            // Timer button
             SizedBox(
               width: double.infinity,
-              child: FlashLightButton(animalId: animal.id),
+              height: 56,
+              child: OutlinedButton.icon(
+                onPressed: _openTimer,
+                style: OutlinedButton.styleFrom(
+                  side: const BorderSide(color: AppColors.borderSubtle),
+                  backgroundColor: AppColors.backgroundCard,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
+                ),
+                icon: const Icon(Icons.timer_outlined,
+                    size: 20, color: AppColors.textSecondary),
+                label: Text(
+                  context.t.detail.repelTimer,
+                  style: GoogleFonts.inter(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w600,
+                    color: AppColors.textSecondary,
+                  ),
+                ),
+              ),
             ),
+            const SizedBox(height: 10),
+            // Flash button (under Timer, full width)
+            FlashLightButton(animalId: widget.animal.id),
           ],
         ),
       ),
